@@ -1,5 +1,9 @@
 # 📅 11-12-2023 | Button 1 | Frontend
 
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS een transition van 300ms aan te roepen zodat de verandering geleidelijk plaatsvind. Verder heb ik aan de animation class een ```border-right``` en ```border``` bottom toegevoegd, zodat de button echt naar het **front** komt. Badum tss 🥁!
+
 ```css
 a:nth-of-type(1) {
   transition: 300ms ease-in-out;
@@ -23,6 +27,10 @@ function frontendHandler() {
 ```
 
 # 📅 11-12-2023 | Button 2 | Design
+
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS een keyframe animation genaamd stripes aan te roepen. Die laat regenboog kleuren in-faden. Hiervoor gebruik ik een linear gradient. Ook gebruik ik een ```background-clip``` door de regenboog alleen te clippen op de tekst, niet op de hele button.
 
 ```css
 @keyframes stripes {
@@ -56,6 +64,10 @@ function designHandler() {
 
 # 📅 11-12-2023 | Button 3 | & (Ampersand)
 
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS een ```transform: rotate(360deg)``` toe te voegen. Hierdoor draait de button een compleet rondje, namelijk 360 graden! Ook zit hier een 300ms timer op zodat het niet instant gebeurt, maar je hem echt een rondje ziet draaien.
+
 ```css
 /* & or Ampersand (3) */
 
@@ -80,6 +92,10 @@ function ampersandHandler() {
 ```
 
 # 📅 11-12-2023 | Button 4 | Development
+
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS de bounce animation aan te roepen. Die maakt gebruik van een ```transform: translateY``` om de button op de Y-as (verticaal) omhoog en naar beneden te laten jumpen.
 
 ```css
 @keyframes bounce {
@@ -110,6 +126,10 @@ function developmentHandler() {
 
 # 📅 11-12-2023 | Button 5 | Sprint 5
 
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt. Door middel van een setTimeout word deze vlass vijf seconden weer verwijderd.
+
+De animation doe ik door in de CSS een ping animation te gebruiken die werkt met scale en opacity. Hierdoor ontstaat er een soort radio ping effect die langzaam wegvaagt. Dit gebeurt 5 keer zoals aangegeven in de animation, omdat het sprint **5** is!
+
 ```css
 @keyframes ping {
   75%, 100% {
@@ -137,6 +157,10 @@ function sprintFiveHandler() {
 ```
 
 # 📅 11-12-2023 | Button 6 | Fix
+
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS gebruik te maken van een ```transform: scale``` zodat de pleister van groot naar klein (of andersom) aan komt gevlogen. Ook gebruik ik hier ```visibility: unset``` en ```visibility: hidden``` omdat de display property problemen gaf. Ik weet nog niet waar dit mee te maken had.
 
 ```css
 .animation__fix img {
@@ -173,6 +197,10 @@ function fixHandler() {
 
 # 📅 11-12-2023 | Button 7 | The
 
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS gebruik te maken van een ```display: none``` en een ```display: inline-flex```. Op deze manier komt het kopje thee erbij wanneer de JavaScript functie uitgevoerd wordt.
+
 ```css
 a:nth-of-type(7) {
   display: inline-flex;
@@ -202,6 +230,10 @@ function theHandler() {
 ```
 
 # 📅 11-12-2023 | Button 8 | Flow
+
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS een keyframe animation te gebruiken die de opacity van ```0.2``` naar ```1``` en weeer naar ```0.2``` laat gaan. Dit doet hij vier keer één seconde, zoals aangegeven in de animation property.
 
 ```css
 @keyframes opacity{
@@ -233,6 +265,10 @@ function flowHandler() {
 
 # 📅 11-12-2023 | Button 9 | User
 
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de ene class verwijderd wordt, en de andere class toegevoegd waardoor er een soort wissel volgt.
+
+De interactie doe ik door in de CSS ```display: none``` en ```display: block``` te gebruiken.
+
 ```css
 .emoji {
   display: none;
@@ -260,6 +296,10 @@ function userHandler() {
 ```
 
 # 📅 11-12-2023 | Button 10 | Interface
+
+Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
+
+De animation doe ik door in de CSS een ```transition``` van 300ms toe te voegen, en een ```transform: scale``` die ervoor zorgt dat de button horizontaal flipt.
 
 ```css
 a:nth-of-type(10) {
