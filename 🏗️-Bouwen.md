@@ -124,7 +124,7 @@ function developmentHandler() {
 }
 ```
 
-# 📅 11-12-2023 | Button 5 | Sprint 5
+# 📅 12-12-2023 | Button 5 | Sprint 5
 
 Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt. Door middel van een setTimeout word deze vlass vijf seconden weer verwijderd.
 
@@ -156,7 +156,7 @@ function sprintFiveHandler() {
 }
 ```
 
-# 📅 11-12-2023 | Button 6 | Fix
+# 📅 12-12-2023 | Button 6 | Fix
 
 Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
 
@@ -229,7 +229,7 @@ function theHandler() {
 }
 ```
 
-# 📅 11-12-2023 | Button 8 | Flow
+# 📅 12-12-2023 | Button 8 | Flow
 
 Hier gebruik ik JavaScript om de button te selecteren, daarna voeg ik een eventListener toe die luistert naar een 'click' en bij een click voert hij de Handler functie uit. Deze functie zorgt ervoor dat de class met de animation toegevoegd wordt.
 
@@ -318,5 +318,43 @@ interactionInterface.addEventListener('click', interfaceHandler);
 
 function interfaceHandler() {
   interactionInterface.classList.toggle('animation__interface');
+}
+```
+
+# 📅 13-12-2023 | Button 11 | BONUS!
+
+Bij het wachten op de checkpoint verveelde ik me, dusss...
+
+Door alle interactions toe te voegen aan de function ```codeHandler``` gaan alle knoppen af als je op het knopje code drukt. Sommige regels heb ik van toggle aan moeten passen naar add en remove met een setTimeout, zodat daarna de buttons wel weer terug gaan naar 'normaal' ;p
+
+```js
+// Code: Absolute Chaos! No return.
+
+const interactionCode = document.querySelector('a:nth-of-type(20)');
+
+interactionCode.addEventListener('click', codeHandler);
+
+function codeHandler() {
+  interaction.classList.toggle('jump');
+  frontendInteraction.classList.toggle('animation__frontend');
+  designInteraction.classList.add('animation__design');
+  ampersandInteraction.classList.toggle('animation__ampersand');
+  developmentInteraction.classList.toggle('animation__development');
+  sprintFiveInteraction.classList.add('animation__sprint-five');
+  kopjeThee.classList.add('active');
+  fixInteraction.classList.add('animation__fix');
+  flowInteraction.classList.toggle('animation__flow');
+  emoji.classList.add('active');
+  text.classList.add('hidden');
+  interactionInterface.classList.toggle('animation__interface');
+
+  setTimeout(function(){
+    designInteraction.classList.remove('animation__design');
+    sprintFiveInteraction.classList.remove('animation__sprint-five');
+    fixInteraction.classList.remove('animation__fix');
+    kopjeThee.classList.remove('active');
+    emoji.classList.remove('active');
+    text.classList.remove('hidden');
+},5000); 
 }
 ```
